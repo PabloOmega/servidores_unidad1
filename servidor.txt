@@ -1,0 +1,12 @@
+Servidor Ubuntu
+Servicio: Apache
+Estado: En ejecucion
+Servicio: Apache
+Servicio: Apache
+Estado: En ejecucion
+Servicio: Apache
+Servicio: Apache
+Estado: En ejecucion
+Servicio: Apache
+Servicio: Apache
+Servicio: Apache
